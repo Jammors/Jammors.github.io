@@ -17,7 +17,7 @@ So I built [Bevy Periscope](https://github.com/Jammors/bevy-periscope), a web-ba
 <video poster="{{ '/assets/bevy-periscope/periscope-demo-poster.jpg' | relative_url }}" controls autoplay muted loop playsinline width="1280" height="720" style="max-width: 100%; height: auto;">
   <source src="{{ '/assets/bevy-periscope/periscope-demo.webm' | relative_url }}" type="video/webm">
   <source src="{{ '/assets/bevy-periscope/periscope-demo.mp4' | relative_url }}" type="video/mp4">
-  <a href="{{ '/assets/bevy-periscope/periscope-demo.mp4' | relative_url }}"><img src="{{ '/assets/bevy-periscope/periscope-demo-preview.jpg' | relative_url }}" alt="Bevy Periscope's Systems tab, showing which systems write and read a resource. The demo video shows connecting to an app, inspecting and editing it live, running a query, browsing the hierarchy and archetypes, watching and sending events, and zooming into a detailed globe."></a>
+  <a href="{{ '/assets/bevy-periscope/periscope-demo.mp4' | relative_url }}"><img src="{{ '/assets/bevy-periscope/periscope-demo-preview.jpg' | relative_url }}" alt="Bevy Periscope's title card, with a button to watch the two-minute demo, which shows connecting to an app, inspecting and editing it live, running a query, browsing the hierarchy and archetypes, watching and sending events, and zooming into a detailed globe."></a>
 </video>
 
 *A tour, recorded against a test world of about 240 entities.*
